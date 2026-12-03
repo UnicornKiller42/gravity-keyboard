@@ -11,7 +11,10 @@
 <body>
   <canvas id="stage" width="800" height="600" aria-hidden="true"></canvas>
   <p id="title">Gravity Keyboard</p>
-  <p id="hint">start typing</p>
+  <p id="hint">
+    <span id="hint-main">start typing</span>
+    <span id="hint-sub">Letters fall and pile up. Enter shakes the pile. Backspace sends the last letter flying.</span>
+  </p>
   <form id="dock" autocomplete="off">
     <input id="typer" type="text" enterkeyhint="go" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="type here" aria-label="Type letters">
     <button type="button" id="shake">Shake</button>

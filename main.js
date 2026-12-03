@@ -3,6 +3,8 @@
   var canvas = document.getElementById("stage");
   var ctx = canvas.getContext("2d");
   var hint = document.getElementById("hint");
+  var hintMain = document.getElementById("hint-main");
+  var hintSub = document.getElementById("hint-sub");
   var dock = document.getElementById("dock");
   var typer = document.getElementById("typer");
   var shakeButton = document.getElementById("shake");
@@ -18,6 +20,11 @@
   var lastThudAt = 0;
   var lastFrame = 0;
   var COLORS = ["#ffd36b", "#ff8fab", "#8de8c2", "#8ecbff", "#ffb38a", "#d7c0ff", "#fff0a6", "#7eebf2"];
+
+  if (window.matchMedia && window.matchMedia("(pointer: coarse)").matches) {
+    hintMain.textContent = "tap, then type";
+    hintSub.textContent = "Letters fall and pile up. Tap Shake to jolt the pile. Delete sends the last letter flying.";
+  }
 
   function viewBox() {
     var vv = window.visualViewport;
